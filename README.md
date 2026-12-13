@@ -33,7 +33,7 @@ It allows users to add internship details, update application statuses, search r
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_LINK
+   git clone https://github.com/Shubham-Wasnik/InternTrack-Pro.git
    ```
 
 2. Open the project folder in VS Code.
