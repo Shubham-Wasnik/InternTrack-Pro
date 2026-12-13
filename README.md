@@ -4,6 +4,9 @@
 InternTrack Pro is a beginner-friendly, console-based C++ application that helps students manage and track their internship applications.
 
 It allows users to add internship details, update application statuses, search records, and view useful statistics.
+## 📸 Project Screenshot
+
+![InternTrack Pro Screenshot](InternTrack-Pro.png)
 
 ## ✨ Features
 
